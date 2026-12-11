@@ -1,17 +1,26 @@
 # spendwise
 
-A new Flutter project.
+# Student Expense Tracker
+
+ICT205 Mobile Application Development, Assessment 2: UI/UX Cross-Platform Prototype (Flutter)
+
+A high-fidelity front-end prototype of a student expense tracker. It has no backend, and all data is fictional.
+
+## Features
+- 5 screens: Welcome, Dashboard, Transactions, Add Expense, Settings
+- Responsive layout (bottom bar on phones, side rail on wide screens)
+- Form validation, search and filters, swipe-to-delete with undo
+- Dark mode, adjustable text size, screen reader labels
+- Privacy features: consent screen, delete all data
+- Ready for future REST API and storage (`toJson` / `fromJson`, provider layer)
+
+## Run it
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Tested on a Samsung Galaxy S24 Ultra (Android 17).
 
-A few resources to get you started if this is your first Flutter project:
+## Structure
+`lib/core` (theme, routes, validators), `lib/domain` (models), `lib/data` (dummy data), `lib/providers` (state), `lib/ui` (screens and widgets)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Author: Mumtahinah Akter Apon
